@@ -2,7 +2,7 @@
 Полная инструкция:
 1.	 [Написать заявку в Service Desk](https://jira.napoleonit.ru/servicedesk/customer/portal/3/create/257) – задача для менеджера проекта с указанием имени, фамилии и почты клиента, чтобы администратор добавил в группу пользователей VPN, и после этого переходите к следующему пункту. 
 2. 	Скачать клиент под свою ОС с [официального сайта](https://openvpn.net/vpn-client/) и установить (кликнуть 2 раза мышкой по скачанному файлу и проследовать инструкции). Если у вас уже был установлен OpenVPN, все равно установите новую версию, так как со старой версией могут быть проблемы с авторизацией.
-3.	Скачать конфиг приложения napoleonit.ovpn [ссылка на файл для скачивания](https://raw.githubusercontent.com/Napoleon-IT/guide/aef2bfe5e649e388218437de27c6bdd9ec8589ee/client.ovpn). Нужно нажать правой кнопкой => Сохранить как.
+3.	Скачать конфиг приложения napoleonit.ovpn [ссылка на файл для скачивания](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/Napoleon-IT/guide/blob/aef2bfe5e649e388218437de27c6bdd9ec8589ee/client.ovpn). В zip архиве нужный файл client.ovpn
 4.	 Запустить приложение OpenVPN Connect (которой вы установили в пункте 2).
 5.	Выбрать вкладку File, нажать Browse.
 6.	Выбрать скачанный файл napoleonit.ovpn (из пункта 3).
