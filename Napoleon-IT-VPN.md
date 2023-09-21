@@ -10,7 +10,7 @@
 <br />**Если вы не помните свой пароль или не знаете, что такое Gitlab, оставьте заявку в** 
 	[**Service Desk**](https://jira.napoleonit.ru/servicedesk/customer/portal/3/create/108).
 2. 	Скачать клиент под свою ОС с [официального сайта](https://openvpn.net/vpn-client/) 	и установить (кликнуть 2 раза мышкой по скачанному файлу и проследовать 	инструкции). Если у вас уже был установлен OpenVPN, все равно установите 	новую версию, так как со старой версией могут быть проблемы с авторизацией.
-3. 	Скачать конфиг приложения [napoleonit.ovpn](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/Napoleon-IT/guide/blob/ad77bbd8ca80a90203491ac7ce9565a7bd5b58ce/napoleonit.ovpn). Файл находится в архиве.
+3. 	Скачать конфиг приложения [napoleonit.ovpn](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/Napoleon-IT/guide/blob/main/napoleonit.ovpn). Файл находится в архиве.
 4.	Запустить приложение OpenVPN Connect (которой вы установили в пункте 2).
 5.	Выбрать вкладку File, нажать Browse.
 6.	Выбрать скачанный файл napoleonit.ovpn (из пункта 3).
